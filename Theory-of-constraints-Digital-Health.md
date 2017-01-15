@@ -47,8 +47,6 @@ Current reality tree (CRT, similar to the current state map used by many organiz
 
 * Core Conflict Cloud (CCC) - A combination of conflict clouds based several UDE's. Looking for deeper conflicts that create the undesirable effects.
 
-F
-***
 * Future Reality Tree (FRT, similar to a future state map) - Once some actions (injections) are chosen (not necessarily detailed) to solve the root cause(s) uncovered in the CRT and to resolve the conflict in the CRD the FRT shows the future states of the system and helps to identify possible negative outcomes of the changes (Negative Branches) and to prune them before implementing the changes.
 
 * Negative Branch Reservations (NBR) - Identify potential negative ramifications of any action (such as an injection, or a half-baked idea). The goal of the NBR is to understand the causal path between the action and negative ramifications so that the negative effect can be "trimmed."
