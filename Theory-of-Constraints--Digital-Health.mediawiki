@@ -1,6 +1,7 @@
 Theory-of-constraints--Digital-Health
+#Agile, #digitalhealth, #mobilehealth, #digitaltransformation, #communication, €Rate-determining step, #cto, #ceo, #cio
 
-linear optimization) is a method to achieve the best outcome (such as maximum profit or lowest cost in a mathematical model whose requirements are represented by linear relationships. Linear programming is a special case of mathematical programming (mathematical optimization).
+linear optimization is a method to achieve the best outcome (such as maximum profit or lowest cost in a mathematical model whose requirements are represented by linear relationships. Linear programming is a special case of mathematical programming (mathematical optimization.
 
 ## A constraint is anything that prevents the system from achieving its goal. 
 
