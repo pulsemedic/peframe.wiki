@@ -1,11 +1,15 @@
 Theory-of-constraints--Digital-Health
-> #Agile, #digitalhealth, #mobilehealth, #digitaltransformation, #communication, €Rate-determining step, #cto, #ceo, #cio
+#Agile, #digitalhealth, #mobilehealth, #digitaltransformation, #communication, €Rate-determining step, #cto, #ceo, #cio
 
-linear optimization is a method to achieve the best outcome (such as maximum profit or lowest cost in a mathematical model whose requirements are represented by linear relationships. Linear programming is a special case of mathematical programming (mathematical optimization.
 
 ## A constraint is anything that prevents the system from achieving its goal. 
 
-There are many ways that constraints can show up, but a core principle within TOC is that there are not tens or hundreds of constraints. There is at least one but at most only a few in any given system. 
+‘There are known knowns. There are things we know that we know. There are known unknowns. That is to say, there are things that we now know we don't know. But there are also unknown unknowns.
+
+Donald Rumsfeld, 
+2002 US Secretary of State for Defence
+
+There are many ways that constraints can show up, but a core principle within TOC is that there are not tens or hundreds of constraints. There is at least one but at most only a few in any given system. linear optimization is a method to achieve the best outcome (such as maximum profit or lowest cost in a mathematical model whose requirements are represented by linear relationships. Linear programming is a special case of mathematical programming (mathematical optimization.
 
 Constraints can be internal or external to the system. An internal constraint is in evidence when the market demands more from the system than it can deliver. If this is the case, then the focus of the organisation should be on discovering that constraint and following the five focusing steps to open it up (and potentially remove it). 
 
@@ -67,3 +71,4 @@ H. William Dettmer. The Logical Thinking Process: A Systems Approach to Complex 
 @symbol7th
 https://www.7thsymbol.co/
 A Digital Health transformation agile collaboration between, medics and their finger on the pulse, web developers, graphic designers, for a saving of lives.
+
