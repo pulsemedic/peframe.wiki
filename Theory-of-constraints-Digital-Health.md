@@ -1,6 +1,4 @@
 Theory-of-constraints--Digital-Health
-#Agile, #digitalhealth, #mobilehealth, #digitaltransformation, #communication, €Rate-determining step, #cto, #ceo, #cio
-
 
 ## A constraint is anything that prevents the system from achieving its goal. 
 
@@ -72,3 +70,4 @@ H. William Dettmer. The Logical Thinking Process: A Systems Approach to Complex 
 https://www.7thsymbol.co/
 A Digital Health transformation agile collaboration between, medics and their finger on the pulse, web developers, graphic designers, for a saving of lives.
 
+#Agile, #digitalhealth, #mobilehealth, #digitaltransformation, #communication, #Rate-determiningstep, #cto, #ceo, #cio
