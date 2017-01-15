@@ -65,9 +65,10 @@ Goldratt, Eliyahu M. (1990). What is this thing called Theory of Constraints and
 
 H. William Dettmer. The Logical Thinking Process: A Systems Approach to Complex Problem Solving (2007)
 
-@pulsemeedic
+@pulsemedic
 @symbol7th
 https://www.7thsymbol.co/
+www.pulsemedicservices.co.uk
 A Digital Health transformation agile collaboration between, medics and their finger on the pulse, web developers, graphic designers, for a saving of lives.
 
 #Agile, #digitalhealth, #mobilehealth, #digitaltransformation, #communication, #Rate-determiningstep, #cto, #ceo, #cio
